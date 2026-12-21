@@ -9,6 +9,6 @@
     "lint": "npm --prefix eazywed run lint"
   },
   "devDependencies": {
-    "concurrently": "^10.0.7"
+    "concurrently": "^10.1.0"
   }
 }
